@@ -1,0 +1,313 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA00000000000000000001 /* RollkeeperApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000001 /* RollkeeperApp.swift */; };
+		AA00000000000000000002 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000002 /* AppModel.swift */; };
+		AA00000000000000000003 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000003 /* ContentView.swift */; };
+		AA00000000000000000004 /* FilmstripView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000004 /* FilmstripView.swift */; };
+		AA00000000000000000005 /* PreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000005 /* PreviewView.swift */; };
+		AA00000000000000000006 /* TagsSidebar.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000006 /* TagsSidebar.swift */; };
+		AA00000000000000000007 /* GPSPopover.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000007 /* GPSPopover.swift */; };
+		AA00000000000000000008 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000008 /* SettingsView.swift */; };
+		AA00000000000000000009 /* ThumbnailService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000009 /* ThumbnailService.swift */; };
+		AA0000000000000000000A /* Resources in Resources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000A /* Resources */; };
+		AA0000000000000000000C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000E /* Assets.xcassets */; };
+		AA0000000000000000000B /* RollkeeperCore in Frameworks */ = {isa = PBXBuildFile; productRef = CC00000000000000000001 /* RollkeeperCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		BB00000000000000000001 /* RollkeeperApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RollkeeperApp.swift; sourceTree = "<group>"; };
+		BB00000000000000000002 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		BB00000000000000000003 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BB00000000000000000004 /* FilmstripView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilmstripView.swift; sourceTree = "<group>"; };
+		BB00000000000000000005 /* PreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewView.swift; sourceTree = "<group>"; };
+		BB00000000000000000006 /* TagsSidebar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagsSidebar.swift; sourceTree = "<group>"; };
+		BB00000000000000000007 /* GPSPopover.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GPSPopover.swift; sourceTree = "<group>"; };
+		BB00000000000000000008 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BB00000000000000000009 /* ThumbnailService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThumbnailService.swift; sourceTree = "<group>"; };
+		BB0000000000000000000A /* Resources */ = {isa = PBXFileReference; lastKnownFileType = folder; name = exiftool; path = Rollkeeper/Resources/exiftool; sourceTree = SOURCE_ROOT; };
+		BB0000000000000000000B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BB0000000000000000000C /* Rollkeeper.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Rollkeeper.entitlements; sourceTree = "<group>"; };
+		BB0000000000000000000D /* Rollkeeper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Rollkeeper.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB0000000000000000000E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DD00000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000B /* RollkeeperCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		EE00000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				EE00000000000000000002 /* Rollkeeper */,
+				FF00000000000000000001 /* RollkeeperCore */,
+				EE00000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EE00000000000000000002 /* Rollkeeper */ = {
+			isa = PBXGroup;
+			children = (
+				BB00000000000000000001 /* RollkeeperApp.swift */,
+				BB00000000000000000002 /* AppModel.swift */,
+				BB00000000000000000003 /* ContentView.swift */,
+				BB00000000000000000004 /* FilmstripView.swift */,
+				BB00000000000000000005 /* PreviewView.swift */,
+				BB00000000000000000006 /* TagsSidebar.swift */,
+				BB00000000000000000007 /* GPSPopover.swift */,
+				BB00000000000000000008 /* SettingsView.swift */,
+				BB00000000000000000009 /* ThumbnailService.swift */,
+				BB0000000000000000000A /* Resources */,
+				BB0000000000000000000E /* Assets.xcassets */,
+				BB0000000000000000000B /* Info.plist */,
+				BB0000000000000000000C /* Rollkeeper.entitlements */,
+			);
+			path = Rollkeeper/Rollkeeper;
+			sourceTree = "<group>";
+		};
+		EE00000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000000000000000000D /* Rollkeeper.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FF00000000000000000001 /* RollkeeperCore */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper;
+			name = RollkeeperCore;
+			path = RollkeeperCore;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1100000000000000000001 /* Rollkeeper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2200000000000000000001 /* Build configuration list for PBXNativeTarget "Rollkeeper" */;
+			buildPhases = (
+				3300000000000000000001 /* Sources */,
+				DD00000000000000000001 /* Frameworks */,
+				4400000000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Rollkeeper;
+			packageProductDependencies = (
+				CC00000000000000000001 /* RollkeeperCore */,
+			);
+			productName = Rollkeeper;
+			productReference = BB0000000000000000000D /* Rollkeeper.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5500000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					1100000000000000000001 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+				};
+			};
+			buildConfigurationList = 6600000000000000000001 /* Build configuration list for PBXProject "Rollkeeper" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = EE00000000000000000001;
+			packageReferences = (
+				7700000000000000000001 /* XCLocalSwiftPackageReference "RollkeeperCore" */,
+			);
+			productRefGroup = EE00000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1100000000000000000001 /* Rollkeeper */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4400000000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000A /* Resources in Resources */,
+				AA0000000000000000000C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3300000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA00000000000000000001 /* RollkeeperApp.swift in Sources */,
+				AA00000000000000000002 /* AppModel.swift in Sources */,
+				AA00000000000000000003 /* ContentView.swift in Sources */,
+				AA00000000000000000004 /* FilmstripView.swift in Sources */,
+				AA00000000000000000005 /* PreviewView.swift in Sources */,
+				AA00000000000000000006 /* TagsSidebar.swift in Sources */,
+				AA00000000000000000007 /* GPSPopover.swift in Sources */,
+				AA00000000000000000008 /* SettingsView.swift in Sources */,
+				AA00000000000000000009 /* ThumbnailService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		8800000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8800000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		9900000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Rollkeeper/Rollkeeper/Rollkeeper.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Rollkeeper/Rollkeeper/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yannickschuchmann.rollkeeper;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9900000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Rollkeeper/Rollkeeper/Rollkeeper.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Rollkeeper/Rollkeeper/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yannickschuchmann.rollkeeper;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6600000000000000000001 /* Build configuration list for PBXProject "Rollkeeper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8800000000000000000001 /* Debug */,
+				8800000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2200000000000000000001 /* Build configuration list for PBXNativeTarget "Rollkeeper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9900000000000000000001 /* Debug */,
+				9900000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		7700000000000000000001 /* XCLocalSwiftPackageReference "RollkeeperCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = RollkeeperCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CC00000000000000000001 /* RollkeeperCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RollkeeperCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 5500000000000000000001 /* Project object */;
+}

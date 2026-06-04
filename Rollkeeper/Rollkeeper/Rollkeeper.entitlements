@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!--
+      Developer ID, non-sandboxed (Decision §12.1). Hardened runtime is set via
+      build settings (ENABLE_HARDENED_RUNTIME). Executing the out-of-bundle
+      /usr/bin/perl from a hardened-runtime app must be verified in testing
+      (Phase 5). If it is blocked, add allow-dyld-environment-variables here.
+    -->
+</dict>
+</plist>
